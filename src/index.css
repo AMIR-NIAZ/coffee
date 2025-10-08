@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{
+    @font-face{
+        font-family: "Dana";
+        src: local("Dana"), url("../public/font/Dana-FaNum-Regular.ttf") format("truetype");
+    }
+    @font-face{
+        font-family: "Medium";
+        src: local("Dana"), url("../public/font/Dana-FaNum-Medium.ttf") format("truetype");
+    }
+    @font-face{
+        font-family: "DemiBold";
+        src: local("Dana"), url("../public/font/Dana-FaNum-DemiBold.ttf") format("truetype");
+    }
+    @font-face{
+        font-family: "MorabaBolde";
+        src: local("Morebe"), url("../public/font/Morabba-Bold.ttf") format("truetype");
+    }
+    @font-face{
+        font-family: "MorabaLight";
+        src: local("Morebe"), url("../public/font/Morabba-Light.ttf") format("truetype");
+    }
+    @font-face{
+        font-family: "MorabaRegular";
+        src: local("Morebe"), url("../public/font/Morabba-Regular.ttf") format("truetype");
+    }
+    body {
+        background-color: #e5e7eb;}
+}

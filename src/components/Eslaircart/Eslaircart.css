@@ -1,0 +1,29 @@
+*{
+    box-sizing: border-box;
+}
+.mySwiper .swiper-button-prev{
+    color: #000;
+    right: 0px;
+}
+.mySwiper .swiper-button-next{
+    color: #000;
+
+}
+.mySwiper{
+    position: relative;
+    padding: 2px 40px 30px 40px;
+}
+.pri{
+    cursor: grab;
+}
+.pri:active{
+    cursor: grabbing;
+}
+.mySwiper .swiper-pagination-horizontal{
+    top: 260px;
+}
+
+  .swiper-container {
+    overflow: hidden;
+  }
+    

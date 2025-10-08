@@ -1,0 +1,26 @@
+/* تغییر اندازه کلی نوار اسکرول */
+
+::-webkit-scrollbar {
+    width: 0px;  /* عرض برای اسکرول عمودی */
+    height: 0px; /* ارتفاع برای اسکرول افقی */
+    margin-left: 31px;
+    margin-right: 31px;
+  }
+  
+  /* تغییر رنگ پس‌زمینه نوار اسکرول */
+  ::-webkit-scrollbar-track {
+    background: rgb(63 63 70);
+    border-radius: 10px;
+  }
+  
+  /* تغییر ظاهر دسته‌ی اسکرول */
+  ::-webkit-scrollbar-thumb {
+    background: rgb(254 215 170);
+    border-radius: 10px;
+  }
+  
+  /* تغییر ظاهر دسته‌ی اسکرول هنگام هاور شدن */
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
